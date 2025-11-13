@@ -1,0 +1,47 @@
+.o_estate_dashboard {
+    padding: 20px;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.o_estate_header {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card {
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+}
+
+.card-img-top {
+    border-radius: 8px 8px 0 0;
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.35em 0.65em;
+}
+
+.histogram-container {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.histogram-bar {
+    margin-bottom: 8px;
+}
+
+.histogram-bar .progress {
+    margin-bottom: 4px;
+}
+
+.list-group-item:hover {
+    background-color: #f8f9fa;
+}
